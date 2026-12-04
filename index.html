@@ -14,7 +14,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="es_MX">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" as="image" href="fotos/hero.jpg">
+<link rel="preload" as="image" href="fotos/hero.jpg?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,400;1,500&family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
@@ -124,7 +124,7 @@ h2 em,.h2 em{font-family:var(--script);font-style:normal;font-weight:400;font-si
 
 /* ---------- portada con foto ---------- */
 .hero{position:relative;isolation:isolate;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;justify-content:center;text-align:center;color:#F2E9DC;overflow:hidden;padding:clamp(90px,12vh,140px) 14px clamp(110px,15vh,150px)}
-.hero-photo{position:absolute;inset:-6% 0;z-index:0;background:url('fotos/hero.jpg') center 22%/cover;transform:scale(1.12);transition:transform 9s cubic-bezier(.2,.6,.2,1)}
+.hero-photo{position:absolute;inset:-6% 0;z-index:0;background:url('fotos/hero.jpg?v=2') center 0%/cover;transform:scale(1.12);transition:transform 9s cubic-bezier(.2,.6,.2,1)}
 .go .hero-photo{transform:scale(1)}
 .hero-veil{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(11,10,12,.55) 0%,rgba(11,10,12,.08) 26%,rgba(11,10,12,.12) 44%,rgba(11,10,12,.72) 66%,rgba(11,10,12,.95) 84%,#0B0A0C 100%)}
 .hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:var(--fade);z-index:4;pointer-events:none;background:linear-gradient(to bottom,rgb(var(--next)/0) 0%,rgb(var(--next)/.05) 15%,rgb(var(--next)/.18) 29%,rgb(var(--next)/.35) 41%,rgb(var(--next)/.55) 53%,rgb(var(--next)/.74) 65%,rgb(var(--next)/.9) 78%,rgb(var(--next)/.98) 91%,rgb(var(--next)/1) 100%)}
@@ -318,6 +318,9 @@ h2 em,.h2 em{font-style:italic;font-weight:600;font-size:1.2em}
 .hero-veil::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(11,10,12,.25) 0%,rgba(11,10,12,.28) 45%,rgba(11,10,12,.4) 70%,transparent 88%)}
 .hero-eye .caps{color:#fbf0ec;text-shadow:0 1px 8px rgba(11,10,12,.9)}
 .big-env .b-card b{font-size:clamp(23px,6vw,30px);white-space:nowrap}
+.hero .hero-in{justify-content:flex-end;padding-bottom:clamp(66px,8vh,96px)}
+.hero .names{margin:6px 0 8px;font-size:clamp(52px,15vw,100px)}
+.hero-veil::after{background:linear-gradient(to bottom,rgba(11,10,12,.12) 0%,transparent 30%,rgba(11,10,12,.55) 58%,rgba(11,10,12,.8) 80%,transparent 96%)}
 </style>
 </head>
 <body class="locked">
